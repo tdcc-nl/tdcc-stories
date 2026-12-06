@@ -14,7 +14,7 @@ audience:
   - data-stewards
 organisations:
   - TDCC LSH
-  - ELIXIR-NL
+  - ELIXIR NL
 tags:
   - fair
   - rdm
@@ -27,7 +27,7 @@ links:
     url: https://fairsharing.org/
   - label: bio.tools
     url: https://bio.tools/
-  - label: Workfluwhub
+  - label: Workflowhub
     url: https://workflowhub.eu/
   - label: TeSS
     url: https://tess.elixir-europe.org/
@@ -71,7 +71,7 @@ Through ELIXIR NL, hosted by Health-RI, you can reach Dutch experts working on l
 
 The [TDCC LSH projects](https://tdcc.nl/lsh/) and the other stories on this site show how people in Dutch life sciences and health research tackled problems like yours.
 
-### Tips
+## Tips
 
 - Ask help from your institute's data steward as well. They often know what is already arranged locally.
 - Search by the task you have. RDMkit and bio.tools are both organised that way.
