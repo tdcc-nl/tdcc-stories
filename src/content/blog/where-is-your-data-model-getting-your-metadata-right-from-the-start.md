@@ -1,5 +1,5 @@
 ---
-title: Where is your data model? Getting your metadata right from the start
+title: Getting your metadata ready for a repository using Metaseed
 description: >-
   Your spreadsheet, the standard for your field and the repository each describe
   your experiment in their own way. At CropXR we wrote our data model down in
@@ -7,7 +7,7 @@ description: >-
 pubDatetime: 2026-12-06
 modDatetime: 2026-12-06
 author: Mijke Jetten & Sören Wacker
-draft: true
+draft: false
 featured: false
 storyType: how-to
 audience:
