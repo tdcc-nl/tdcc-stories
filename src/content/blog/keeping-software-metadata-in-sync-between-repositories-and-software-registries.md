@@ -42,17 +42,11 @@ You wrote a bioinformatics tool. The code lives on GitHub, with a README, a lice
 
 That is the normal situation, not the exception. We wanted to see if a small piece of software could keep the two in step, so people don't have to.
 
-&gt; **Some terms**
-
-&gt;
-
-&gt; **Repository**: where the code is developed, here GitHub.
-
-&gt; **Registry**: a curated catalogue of tools with stable identifiers and structured metadata, here [bio.tools](http://bio.tools).
-
-&gt; **EDAM**: an ontology of bioinformatics topics, operations, data types and formats, used by [bio.tools](http://bio.tools) to describe what a tool does.
-
-&gt; **Curation**: a person checking, completing and correcting a registry entry.
+> **Some terms**
+> Repository: where the code is developed, here GitHub.
+> Registry: a curated catalogue of tools with stable identifiers and structured metadata, here [bio.tools](http://bio.tools).
+> EDAM: an ontology of bioinformatics topics, operations, data types and formats, used by [bio.tools](http://bio.tools) to describe what a tool does.
+> Curation: a person checking, completing and correcting a registry entry.
 
 ## Why it's hard
 
