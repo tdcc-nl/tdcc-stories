@@ -7,8 +7,8 @@ description: >-
 pubDatetime: 2026-12-07
 modDatetime: 2026-12-07
 author: TDCC LSH
-draft: true
-featured: false
+draft: false
+featured: true
 storyType: how-to
 audience:
   - research-software-engineers
