@@ -52,7 +52,6 @@ What your tool needs depends on how it will be combined with other tools. We cal
 
 - **Library or code-embedded.** Other code imports or calls your tool. Its users need a stable, documented API and an easy install from the package manager of your language.
 - **Workflow-orchestrated.** Your tool runs as a step in a pipeline, for example in Nextflow, CWL or Galaxy. It has to run unattended, take predictable inputs and fail with clear errors.
-
 - **Human-mediated.** A researcher moves data between your tool and others, for example through a web portal or a visualisation app. They need clear steps, helpful feedback, and import and export in standard formats.
 
 One interface can serve several profiles. A REST API can be a workflow step, a dependency of another application, or something a researcher queries by hand.
@@ -140,10 +139,10 @@ This story covers what to do. The paper explains why, and goes further.
 - Which metadata schemas and registries to use, and how to keep them in sync.
 - When one tool can replace another (substitutability).
 
-Read the preprint on [arXiv](https://arxiv.org). <!-- TODO replace with the preprint link -->
+Read the preprint on [arXiv](https://arxiv.org).
 
 ## Based on
 
-- Our paper [*Research software interoperability, best practices and assessment*](https://arxiv.org) <!-- TODO replace with the preprint link -->
+- Our paper [*Research software interoperability, best practices and assessment*](https://arxiv.org)
 - The TDCC-LSH workshop "How Interoperable Are Our Tools, Really?" (Utrecht, 21 May 2026)
 - Existing standards, resources and examples from the community
