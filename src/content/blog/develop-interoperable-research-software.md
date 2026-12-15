@@ -1,7 +1,10 @@
 ---
 title: Develop interoperable research software
-description: Practical starting points for research software developers who want their tools to work well with other software, data and infrastructure.
+description: >-
+  Practical starting points for research software developers who want their
+  tools to work well with other software, data and infrastructure.
 pubDatetime: 2026-11-23
+modDatetime: 2026-12-15
 author: TDCC LSH
 draft: false
 featured: true
@@ -25,12 +28,12 @@ links:
     url: https://edamontology.org
   - label: WorkflowHub
     url: https://workflowhub.eu
-  - label: RO-Crate
-    url: https://www.researchobject.org/ro-crate/
   - label: Research Software Directory
     url: https://research-software-directory.org
+contact:
+  name: Vedran Kasalica
+  email: vedran.kasalica@health-ri.nl
 ---
-
 > This is a short version to get the conversation started. A longer story based on the interoperability white paper will follow.
 
 ## The problem
